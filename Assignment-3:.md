@@ -44,13 +44,13 @@ Step 1: Generating the TF-IDF , TF-IDF Lemma and N-gram output to be given as in
 
 ![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/raw/master/Lab3/Documentation/pc1.JPG)
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment3/documentation/pc2.jpg)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment3/documentation/pc2.JPG)
 
 ![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment3/documentation/pic3.PNG)
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment3/documentation/pc5.jpg)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment3/documentation/pc5.JPG)
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment3/documentation/pc6.jpg)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment3/documentation/pc6.JPG)
 
 
 ## TASK 3: Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questionsand answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
