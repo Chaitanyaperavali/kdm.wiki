@@ -96,18 +96,18 @@ a.Using two datasets 1)Your own data2)Yahoo! Answer data (The training dataconta
 
 ### FV1:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/19.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/25.PNG)
 
 ### FV2:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/20.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/26.PNG)
 
 ### FV3:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/21.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/27.PNG)
 
 ### Question and answer system
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/22.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/28.PNG)
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/23.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/29.PNG)
