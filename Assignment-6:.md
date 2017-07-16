@@ -24,15 +24,19 @@
 
 1)Random Forest
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/5.PNG)  
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/7.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/8.PNG)   
 
 2)Naïve Bayes
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/6.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/9.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/10.PNG) 
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/11.PNG) 
 
 3)Decision Tree
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/7.PNG)  
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/12.PNG)  
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/13.PNG) 
 
 ## TASK 1:
 
@@ -42,25 +46,25 @@ a.Using two datasets 1)Your own data2)Yahoo! Answer data (The training dataconta
 
 ### K-Means:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/8.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/14.PNG)
 
 ### LDA:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/9.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/15.PNG)
 
 ### c.Report on the results on the different Feature Vectors used in classification on your questions/answers datasets
 
 1)FV1: Data => NLP => TF==> Feature Vector
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/10.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/16.PNG)
 
 2)FV2: Data => NLP => TFIDF => Feature Vector
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/11.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/17.PNG)
 
 3)FV3: Data => TFIDF => Feature Vector
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/12.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/18.PNG)
 
 ### d.Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)
 
@@ -68,29 +72,29 @@ a.Using two datasets 1)Your own data2)Yahoo! Answer data (The training dataconta
 
 ### FV1:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/13.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/19.PNG)
 
 ### FV2:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/14.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/20.PNG)
 
 ### FV3:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/15.JPG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/21.PNG)
 
 ### 2)Naïve Bayes
 
 ### FV1:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/16.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/22.PNG)
 
 ### FV2:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/17.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/23.PNG)
 
 ### FV3:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/18.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/24.PNG)
 
 ### 3)Decision Tree
 
