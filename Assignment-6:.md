@@ -76,7 +76,7 @@ a.Using two datasets 1)Your own data2)Yahoo! Answer data (The training dataconta
 
 ### FV3:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/15.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/15.JPG)
 
 ### 2)Naïve Bayes
 
