@@ -50,7 +50,7 @@ a.Using two datasets 1)Your own data2)Yahoo! Answer data (The training dataconta
 
 ### LDA:
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/15.PNG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment5/documentation/15.JPG)
 
 ### c.Report on the results on the different Feature Vectors used in classification on your questions/answers datasets
 
