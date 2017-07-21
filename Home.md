@@ -9,3 +9,5 @@ Please find below the wiki links for each of the Lab assignments.
 <a href = "https://github.com/Chaitanyaperavali/kdm/wiki/Assignment-3:">Assignment 3</a><br>
 <a href = "https://github.com/Chaitanyaperavali/kdm/wiki/Assignment-4:">Assignment 4</a><br>
 <a href = "https://github.com/Chaitanyaperavali/kdm/wiki/Assignment-5:">Assignment 5</a><br>
+<a href = "https://github.com/Chaitanyaperavali/kdm/wiki/Assignment-6:">Assignment 6</a><br>
+
