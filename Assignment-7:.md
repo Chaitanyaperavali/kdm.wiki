@@ -29,17 +29,17 @@ Talks held on Gibraltar's future.Two days of talks on the future of Gibraltar be
 
 ### a.Your own data
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment7/Documents/5.JPG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment7/Documents/5.png)
 
 ### b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment7/Documents/6.JPG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment7/Documents/6.png)
 
 **c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled). **
 
 Automatically create a set of individuals and triplets from your dataset based on classes and properties in your ontology: created a set of individuals and triplets from your dataset based on classes
 
-![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment7/Documents/7.JPG)
+![](https://github.com/Chaitanyaperavali/kdm/blob/master/Assignments/Assignment7/Documents/7.png)
 
 Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results:
 
