@@ -1,4 +1,5 @@
-### Objective: The Objective of this lab is to Generate a knowledge graph (ontology learning) as explained in tutorial in the following manner and Design your own ontology (classes, hierarchy, object and data properties) based on two dataset.
+### Objective: 
+The Objective of this lab is to Generate a knowledge graph (ontology learning) as explained in tutorial in the following manner and Design your own ontology (classes, hierarchy, object and data properties) based on two dataset.
 
 ### In Class Question:
 
